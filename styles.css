@@ -832,3 +832,14 @@ body {
   .stop { min-height: 112px; }
   .note-panel { padding: 1.25rem 1.15rem; }
 }
+
+/* v5.1 stats width and dark contrast fix */
+.stats { max-width: none; width: 100%; color: var(--ink); }
+.stats li { color: var(--ink) !important; }
+.stats span { white-space: nowrap; }
+[data-theme="dark"] .stats { background: #242922; }
+[data-theme="dark"] .stats strong, [data-theme="dark"] .stats span { color: #f6f1df; }
+.note-panel { grid-template-rows: auto auto auto 1fr; }
+#noteSummary { align-self: start; margin-top: .55rem; }
+.note-link { align-self: start; }
+@media (max-width: 720px) { .stats span { white-space: normal; } }
