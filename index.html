@@ -77,7 +77,7 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">Welcome to my support desk</p>
-          <h1>A calm corner.<br>For busy systems.</h1>
+          <h1>A calm corner.<br><span class="hero-accent">For busy systems.</span></h1>
           <p class="lede">
             I&rsquo;m Jasmeet Johal. I help applications, users and the
             platforms underneath stay unblocked, with clear triage, careful
@@ -96,11 +96,24 @@
             <a class="btn btn-light" href="mailto:jasjohal2746@gmail.com">Email me</a>
           </div>
           <p class="hand-note" aria-hidden="true">start with a stop below, the kettle is on &#8595;</p>
+          <ul class="stats" aria-label="Portfolio at a glance">
+            <li><strong data-count="8">8</strong><span>projects</span></li>
+            <li><strong data-count="2">2</strong><span>original builds</span></li>
+            <li><strong data-count="4">4</strong><span>featured stops</span></li>
+            <li><strong data-count="6">6</strong><span>contributor projects</span></li>
+          </ul>
         </div>
 
         <div class="scene" role="img" aria-label="A small illustrated neighbourhood: a support desk house, a server house and a cloud house, with badges showing a sorted ticket, a healthy service and checked logs.">
           <div class="orbit" aria-hidden="true"><span class="orbit-dot"></span></div>
           <div class="sun" aria-hidden="true"></div>
+          <div class="hill hill-a" aria-hidden="true"></div>
+          <div class="hill hill-b" aria-hidden="true"></div>
+          <span class="tree tree-a" aria-hidden="true"></span>
+          <span class="tree tree-b" aria-hidden="true"></span>
+          <span class="tree tree-c" aria-hidden="true"></span>
+          <span class="lamp lamp-a" aria-hidden="true"></span>
+          <span class="lamp lamp-b" aria-hidden="true"></span>
           <div class="cloud cloud-a" aria-hidden="true"></div>
           <div class="cloud cloud-b" aria-hidden="true"></div>
           <div class="house house-peach" aria-hidden="true">
@@ -138,7 +151,8 @@
             <span class="stop-num">04</span><span class="stop-name">CloudOps tracker</span><span class="stop-kind">Contributor project</span>
           </button>
         </div>
-        <article class="note-panel" aria-live="polite">
+        <article class="note-panel" id="notePanel" aria-live="polite">
+          <div class="note-progress" aria-hidden="true"><span id="noteProgress"></span></div>
           <p class="note-eyebrow"><span id="noteCounter">You&rsquo;re exploring 01 / 04</span> <span class="note-dot" aria-hidden="true">&middot;</span> <span id="discovered">1 of 4 stops discovered</span></p>
           <h2 id="noteTitle">App Support Incident Platform</h2>
           <p id="noteSummary">A small, complete version of the tools a support team uses every day. Incidents carry severities and SLAs, escalate by policy, and can be opened by a simulated service health failure. From there you search the logs, check SQL investigation queries, match a knowledge base article, resolve with a root cause, and export analytics as CSV for BI tools. Python standard library and SQLite, synthetic data only.</p>
@@ -147,6 +161,13 @@
           </ul>
           <p class="note-link"><a id="noteRepo" href="https://github.com/jasjohal200/app-support-incident-platform">Open the repository <span aria-hidden="true">&#8599;</span></a></p>
         </article>
+      </div>
+
+      <div class="ticker" aria-label="Tools and topics in this portfolio">
+        <div class="ticker-track">
+          <span>Incidents</span><span aria-hidden="true">&#10022;</span><span>Logs</span><span aria-hidden="true">&#10022;</span><span>SQL</span><span aria-hidden="true">&#10022;</span><span>Monitoring</span><span aria-hidden="true">&#10022;</span><span>APIs</span><span aria-hidden="true">&#10022;</span><span>Docker</span><span aria-hidden="true">&#10022;</span><span>Kubernetes</span><span aria-hidden="true">&#10022;</span><span>Terraform</span><span aria-hidden="true">&#10022;</span><span>AWS</span><span aria-hidden="true">&#10022;</span><span>Google Cloud</span><span aria-hidden="true">&#10022;</span><span>Linux</span><span aria-hidden="true">&#10022;</span>
+          <span aria-hidden="true">Incidents &#10022; Logs &#10022; SQL &#10022; Monitoring &#10022; APIs &#10022; Docker &#10022; Kubernetes &#10022; Terraform &#10022; AWS &#10022; Google Cloud &#10022; Linux &#10022;</span>
+        </div>
       </div>
     </section>
 
@@ -162,67 +183,75 @@
         </p>
 
         <div class="card-grid">
-          <article class="card card-peach">
+          <article data-reveal class="card card-peach">
             <p class="card-top"><span class="card-num">01</span><span class="card-tag">Original build</span></p>
             <h3>App Support Incident Platform</h3>
             <p>Incident tracking with severities, SLAs and escalation rules, service health checks you can fail on purpose, searchable logs, a knowledge base, SQL investigation queries, and analytics with BI-ready CSV exports. Python standard library only, SQLite, synthetic data.</p>
             <ul class="tag-list"><li>Python</li><li>SQLite</li><li>SQL</li><li>Incident management</li></ul>
+            <details class="card-more"><summary>What to look at</summary><ul><li>Trigger a health failure and watch an incident open, escalate and close with a root cause.</li><li>SQL views and CSV exports shaped for BI reporting.</li></ul></details>
             <p class="card-link"><a href="https://github.com/jasjohal200/app-support-incident-platform">app-support-incident-platform <span aria-hidden="true">&#8599;</span></a></p>
           </article>
 
-          <article class="card card-lilac">
+          <article data-reveal class="card card-lilac">
             <p class="card-top"><span class="card-num">02</span><span class="card-tag">Original build</span></p>
             <h3>Deployment and Monitoring Platform</h3>
             <p>A Python app with /health, /metrics and /version endpoints, containerised with Docker and watched by Prometheus and Grafana. GitHub Actions CI, a Terraform description of the setup, health-check and rollback scripts, and a Linux runbook for when things go wrong.</p>
             <ul class="tag-list"><li>Docker</li><li>Prometheus</li><li>Grafana</li><li>GitHub Actions</li><li>Terraform</li></ul>
+            <details class="card-more"><summary>What to look at</summary><ul><li>Health, metrics and version endpoints, scraped by Prometheus.</li><li>Rollback script and runbook for the bad release day.</li></ul></details>
             <p class="card-link"><a href="https://github.com/jasjohal200/deployment-monitoring-platform">deployment-monitoring-platform <span aria-hidden="true">&#8599;</span></a></p>
           </article>
 
-          <article class="card card-mint">
+          <article data-reveal class="card card-mint">
             <p class="card-top"><span class="card-num">03</span><span class="card-tag">Contributor project</span></p>
             <h3>Helpdesk Ticketing API</h3>
             <p>An ASP.NET Core (.NET 10) REST API with a small browser dashboard, backed by PostgreSQL 17. It runs as a non-root Docker container and ships with Helm charts for GKE behind an HTTPS gateway with Identity-Aware Proxy. Separate live and ready health checks, validation and rate limiting.</p>
             <ul class="tag-list"><li>.NET 10</li><li>PostgreSQL</li><li>Docker</li><li>Helm</li><li>GKE</li></ul>
+            <details class="card-more"><summary>What to look at</summary><ul><li>Separate live and ready checks, so a database outage does not restart pods.</li><li>Validated tickets, rate limiting and IAP identity checks.</li></ul></details>
             <p class="card-link"><a href="https://github.com/jasjohal200/helpdesk-ticketing-api">helpdesk-ticketing-api <span aria-hidden="true">&#8599;</span></a></p>
           </article>
 
-          <article class="card card-butter">
+          <article data-reveal class="card card-butter">
             <p class="card-top"><span class="card-num">04</span><span class="card-tag">Contributor project</span></p>
             <h3>CloudOps Incident Tracker (AWS)</h3>
             <p>Incident tracking as a three-tier system on AWS: an ASP.NET Core MVC web front end, a .NET 8 Web API with /api/incidents and /healthz, Entity Framework Core, and RDS SQL Server in isolated subnets. Terraform builds the VPC across two availability zones.</p>
             <ul class="tag-list"><li>AWS</li><li>.NET 8</li><li>EF Core</li><li>RDS SQL Server</li><li>Terraform</li></ul>
+            <details class="card-more"><summary>What to look at</summary><ul><li>Web, API and database tiers, each with a clear job.</li><li>Terraform VPC with the database in isolated subnets.</li></ul></details>
             <p class="card-link"><a href="https://github.com/jasjohal200/cloudops-incident-tracker-aws">cloudops-incident-tracker-aws <span aria-hidden="true">&#8599;</span></a></p>
           </article>
 
-          <article class="card card-mint">
+          <article data-reveal class="card card-mint">
             <p class="card-top"><span class="card-num">05</span><span class="card-tag">Contributor project</span></p>
             <h3>Banking Release Platform (EKS)</h3>
             <p>A fictional banking platform for practising release work: two .NET APIs in containers, Kubernetes deployment with Helm on Amazon EKS, Terraform-managed AWS infrastructure, CI/CD gates, monitoring and incident runbooks. All accounts and payments are made up. No real money moves.</p>
             <ul class="tag-list"><li>Amazon EKS</li><li>Kubernetes</li><li>Helm</li><li>Terraform</li><li>CI/CD</li></ul>
+            <details class="card-more"><summary>What to look at</summary><ul><li>Two fictional APIs released through CI/CD gates to EKS.</li><li>Helm charts, monitoring and incident runbooks included.</li></ul></details>
             <p class="card-link"><a href="https://github.com/jasjohal200/banking-release-platform-eks">banking-release-platform-eks <span aria-hidden="true">&#8599;</span></a></p>
           </article>
 
-          <article class="card card-peach">
+          <article data-reveal class="card card-peach">
             <p class="card-top"><span class="card-num">06</span><span class="card-tag">Contributor project</span></p>
             <h3>Linux Server Hardening with Ansible</h3>
             <p>An Ansible role that applies a security baseline to Ubuntu, Debian and RHEL-family hosts: SSH key-only login, no root or password login, MaxAuthTries 3, fail2ban, and unattended upgrades on Debian-family hosts. Settings go in a validated drop-in config, and SSH restarts only when something changes.</p>
             <ul class="tag-list"><li>Ansible</li><li>Linux</li><li>SSH</li><li>fail2ban</li></ul>
+            <details class="card-more"><summary>What to look at</summary><ul><li>Key-only SSH, fail2ban and unattended upgrades in one role.</li><li>Validated drop-in config, restarts only on change.</li></ul></details>
             <p class="card-link"><a href="https://github.com/jasjohal200/linux-server-hardening-ansible">linux-server-hardening-ansible <span aria-hidden="true">&#8599;</span></a></p>
           </article>
 
-          <article class="card card-butter">
+          <article data-reveal class="card card-butter">
             <p class="card-top"><span class="card-num">07</span><span class="card-tag">Contributor project</span></p>
             <h3>Helpdesk Cloud Infrastructure</h3>
             <p>Terraform for the Google Cloud foundation behind the helpdesk ticketing app: VPC networking, a GKE Autopilot cluster, private Cloud SQL PostgreSQL, Artifact Registry, IAM with Workload Identity, Secret Manager metadata, and the HTTPS certificate and IAP access layers. The companion to project 03.</p>
             <ul class="tag-list"><li>Google Cloud</li><li>Terraform</li><li>GKE Autopilot</li><li>Cloud SQL</li><li>IAM</li></ul>
+            <details class="card-more"><summary>What to look at</summary><ul><li>App and infrastructure split, so releases never need infra permissions.</li><li>Private Cloud SQL, GKE Autopilot and IAP access layers.</li></ul></details>
             <p class="card-link"><a href="https://github.com/jasjohal200/helpdesk-cloud-infrastructure">helpdesk-cloud-infrastructure <span aria-hidden="true">&#8599;</span></a></p>
           </article>
 
-          <article class="card card-lilac">
+          <article data-reveal class="card card-lilac">
             <p class="card-top"><span class="card-num">08</span><span class="card-tag">Contributor project</span></p>
             <h3>AWS EBS Audit Toolkit</h3>
             <p>A read-only Python tool that finds old, unattached EBS volumes, estimates what they cost each month, and writes a grouped JSON or CSV report a cloud operations engineer can triage. It never deletes anything. The deletion plan is a review list only.</p>
             <ul class="tag-list"><li>Python</li><li>AWS</li><li>Cost audit</li><li>JSON and CSV</li></ul>
+            <details class="card-more"><summary>What to look at</summary><ul><li>Read-only by design. It reports, it never deletes.</li><li>Grouped cost summary by account, region and volume type.</li></ul></details>
             <p class="card-link"><a href="https://github.com/jasjohal200/aws-ebs-audit-toolkit">aws-ebs-audit-toolkit <span aria-hidden="true">&#8599;</span></a></p>
           </article>
         </div>
@@ -234,27 +263,27 @@
         <p class="eyebrow">How I work an incident</p>
         <h2 class="section-title">Calm first. Curious second.</h2>
         <ol class="flow">
-          <li class="flow-step flow-peach">
+          <li data-reveal class="flow-step flow-peach">
             <span class="flow-num">1</span>
             <h3>Intake</h3>
             <p>Who is affected, since when, and what changed? Write it down before touching anything.</p>
           </li>
-          <li class="flow-step flow-lilac">
+          <li data-reveal class="flow-step flow-lilac">
             <span class="flow-num">2</span>
             <h3>Triage</h3>
             <p>Severity and impact set the pace. Protect users first, then chase the root cause.</p>
           </li>
-          <li class="flow-step flow-mint">
+          <li data-reveal class="flow-step flow-mint">
             <span class="flow-num">3</span>
             <h3>Logs and SQL</h3>
             <p>Follow the evidence: health checks, logs, metrics and database queries, in that order.</p>
           </li>
-          <li class="flow-step flow-butter">
+          <li data-reveal class="flow-step flow-butter">
             <span class="flow-num">4</span>
             <h3>Fix and verify</h3>
             <p>Small, reversible fix where possible. Then prove it works, do not just assume it.</p>
           </li>
-          <li class="flow-step flow-peach">
+          <li data-reveal class="flow-step flow-peach">
             <span class="flow-num">5</span>
             <h3>Document</h3>
             <p>Root cause, fix and follow-ups in the ticket and runbook, so the next person starts ahead.</p>
@@ -268,7 +297,7 @@
         <p class="eyebrow">Skills</p>
         <h2 class="section-title">What I bring to the desk.</h2>
         <div class="skill-grid">
-          <div class="skill-group">
+          <div data-reveal class="skill-group">
             <h3>Support and incidents</h3>
             <ul>
               <li>Incident intake, triage and escalation</li>
@@ -277,7 +306,7 @@
               <li>Runbooks and clear handover writing</li>
             </ul>
           </div>
-          <div class="skill-group">
+          <div data-reveal class="skill-group">
             <h3>Troubleshooting and data</h3>
             <ul>
               <li>Log analysis and health-check debugging</li>
@@ -286,7 +315,7 @@
               <li>REST API checks with status codes and payloads</li>
             </ul>
           </div>
-          <div class="skill-group">
+          <div data-reveal class="skill-group">
             <h3>Cloud platforms</h3>
             <ul>
               <li>AWS: VPC, EC2, RDS, EKS, EBS, IAM basics</li>
@@ -295,7 +324,7 @@
               <li>Cost and resource auditing</li>
             </ul>
           </div>
-          <div class="skill-group">
+          <div data-reveal class="skill-group">
             <h3>DevOps and automation</h3>
             <ul>
               <li>Docker and Kubernetes with Helm</li>
@@ -304,7 +333,7 @@
               <li>Python and shell scripting for repeatable work</li>
             </ul>
           </div>
-          <div class="skill-group">
+          <div data-reveal class="skill-group">
             <h3>Monitoring</h3>
             <ul>
               <li>Prometheus metrics and Grafana dashboards</li>
@@ -312,7 +341,7 @@
               <li>Deployment checks and safe rollback steps</li>
             </ul>
           </div>
-          <div class="skill-group">
+          <div data-reveal class="skill-group">
             <h3>Applications</h3>
             <ul>
               <li>ASP.NET Core APIs and MVC front ends</li>

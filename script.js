@@ -117,6 +117,9 @@
   var noteTags = document.getElementById("noteTags");
   var noteRepo = document.getElementById("noteRepo");
   var discovered = {};
+  var notePanel = document.getElementById("notePanel");
+  var noteProgress = document.getElementById("noteProgress");
+  var accents = ["#ed9a5e", "#a493c9", "#7d9b57", "#d9a92e"];
 
   function pad(n) { return (n < 10 ? "0" : "") + n; }
 
@@ -147,6 +150,8 @@
       });
     }
     if (noteRepo) noteRepo.setAttribute("href", stop.repo);
+    if (notePanel) notePanel.style.setProperty("--note-accent", accents[index] || accents[0]);
+    if (noteProgress) noteProgress.style.width = ((index + 1) / stops.length * 100) + "%";
     if (focusButton && buttons[index]) buttons[index].focus();
   }
 
@@ -166,4 +171,44 @@
   });
 
   if (buttons.length) selectStop(0, false);
+
+  /* Header shadow after scrolling a little */
+  var header = document.querySelector(".site-header");
+  function onScroll() {
+    if (header) header.classList.toggle("is-scrolled", window.scrollY > 12);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* Gentle reveal on scroll, only when motion is welcome */
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll("[data-reveal]"));
+  if (!reduceMotion && !motionPaused && "IntersectionObserver" in window) {
+    revealEls.forEach(function (el) { el.classList.add("reveal"); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
+
+  /* Count up the hero stats once */
+  var counters = Array.prototype.slice.call(document.querySelectorAll("[data-count]"));
+  if (!reduceMotion && !motionPaused && counters.length) {
+    counters.forEach(function (el) {
+      var target = parseInt(el.getAttribute("data-count"), 10) || 0;
+      var start = null;
+      function tick(ts) {
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / 700, 1);
+        el.textContent = String(Math.round(target * p));
+        if (p < 1) window.requestAnimationFrame(tick);
+      }
+      window.requestAnimationFrame(tick);
+    });
+  }
 })();
