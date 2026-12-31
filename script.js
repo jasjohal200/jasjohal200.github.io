@@ -97,13 +97,13 @@
     },
     {
       title: "Helpdesk Ticketing API",
-      summary: "A support ticketing app: an ASP.NET Core (.NET 10) REST API with a small browser dashboard, backed by PostgreSQL 17. It runs as a non-root Docker container and ships with Helm charts for GKE behind an HTTPS gateway with Identity-Aware Proxy. Separate live and ready health checks stop a database outage turning into a restart loop. Contributor project, original repository linked in the repo.",
+      summary: "A support ticketing app: an ASP.NET Core (.NET 10) REST API with a small browser dashboard, backed by PostgreSQL 17. It runs as a non-root Docker container and ships with Helm charts for GKE behind an HTTPS gateway with Identity-Aware Proxy. Separate live and ready health checks stop a database outage turning into a restart loop. Contributor project with earlier work preserved in its history.",
       tags: [".NET 10", "PostgreSQL 17", "REST API", "Docker", "Helm", "GKE"],
       repo: "https://github.com/jasjohal200/helpdesk-ticketing-api"
     },
     {
       title: "CloudOps Incident Tracker (AWS)",
-      summary: "Incident tracking as a three-tier system on AWS. An ASP.NET Core MVC web front end talks to a .NET 8 Web API with /api/incidents and /healthz, data access is Entity Framework Core, and RDS SQL Server sits in isolated database subnets. Terraform builds the VPC across two availability zones. Contributor project, original repository linked in the repo.",
+      summary: "Incident tracking as a three-tier system on AWS. An ASP.NET Core MVC web front end talks to a .NET 8 Web API with /api/incidents and /healthz, data access is Entity Framework Core, and RDS SQL Server sits in isolated database subnets. Terraform builds the VPC across two availability zones. Contributor project with earlier work preserved in its history.",
       tags: ["AWS", ".NET 8", "EF Core", "RDS SQL Server", "Terraform", "Health checks"],
       repo: "https://github.com/jasjohal200/cloudops-incident-tracker-aws"
     }

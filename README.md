@@ -43,9 +43,9 @@ images. The page still reads well with JavaScript off.
 8. `aws-ebs-audit-toolkit`
 
 Two projects are original builds for this portfolio. The other six
-list Jas Johal (@jasjohal200) and Mahmoud Hachem (@mhachem110) as
-project contributors, with original repositories under mhachem110,
-credited in each repository and on the site.
+adapt earlier work by a contributor whose personal identifiers are
+omitted by agreement. Their repositories retain the contribution
+history and document Jas's portfolio work.
 
 ## Running locally
 
