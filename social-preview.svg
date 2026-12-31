@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Jasmeet Johal. A calm corner for busy systems.">
+  <rect width="1200" height="630" fill="#f6f5ef"/>
+  <circle cx="1030" cy="90" r="150" fill="#c9ecd9"/>
+  <circle cx="90" cy="560" r="130" fill="#ffd9c2"/>
+  <rect x="72" y="64" width="76" height="76" rx="20" fill="#22251f"/>
+  <text x="104" y="116" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="900" fill="#faf7ed" text-anchor="middle">jj</text>
+  <path d="M132 78l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#f7e6a2"/>
+  <text x="172" y="100" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#22251f">Jasmeet Johal</text>
+  <text x="172" y="134" font-family="Courier New, monospace" font-size="22" fill="#484d42">Support. Systems. Steady hands.</text>
+  <text x="72" y="300" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="900" fill="#22251f">A calm corner.</text>
+  <text x="72" y="408" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="900" fill="#22251f">For busy systems.</text>
+  <text x="72" y="478" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#484d42">Application support, cloud support and junior DevOps projects.</text>
+  <g font-family="Courier New, monospace" font-size="24" font-weight="700" fill="#22251f">
+    <rect x="72" y="516" width="250" height="52" rx="26" fill="#ffd9c2" stroke="#22251f" stroke-width="2"/>
+    <text x="197" y="550" text-anchor="middle">01 Incidents</text>
+    <rect x="342" y="516" width="250" height="52" rx="26" fill="#ddd3f5" stroke="#22251f" stroke-width="2"/>
+    <text x="467" y="550" text-anchor="middle">02 Monitoring</text>
+    <rect x="612" y="516" width="250" height="52" rx="26" fill="#c9ecd9" stroke="#22251f" stroke-width="2"/>
+    <text x="737" y="550" text-anchor="middle">03 APIs</text>
+    <rect x="882" y="516" width="250" height="52" rx="26" fill="#f7e6a2" stroke="#22251f" stroke-width="2"/>
+    <text x="1007" y="550" text-anchor="middle">04 Cloud</text>
+  </g>
+</svg>

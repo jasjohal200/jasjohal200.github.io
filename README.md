@@ -1,40 +1,50 @@
 # jasjohal200.github.io
 
-Portfolio website for **Jas Johal** - application support, cloud
-support, and junior DevOps.
+Portfolio website for **Jasmeet Johal**: application support, cloud
+support, IT operations, and junior DevOps.
+
+Live site: https://jasjohal200.github.io/
 
 - GitHub: [github.com/jasjohal200](https://github.com/jasjohal200)
 - Email: jasjohal2746@gmail.com
 
-## About this site
+## Design
 
-A static site with no build step and no external dependencies. It works
-from `file://` for local review and on GitHub Pages once published.
+A calm corner for busy systems. Cream paper background, ink text, and
+peach, lilac, mint, and butter project colours, with DM Sans for text
+and IBM Plex Mono for labels. The hero has a CSS illustrated support
+desk neighbourhood, four featured project stops that update an
+exploring panel, dark mode, and a pause animation control. No build
+step, no framework, and no external images. The page still reads well
+with JavaScript off.
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Page content: about, target roles, projects, skills, contact |
-| `styles.css` | Responsive styling, system fonts, no CDN assets |
-| `script.js` | Mobile navigation toggle and footer year (progressive enhancement) |
+| `index.html` | Hero, featured stops, all 8 projects, incident flow, skills, about, contact |
+| `styles.css` | Responsive light and dark styling, reduced motion support |
+| `script.js` | Featured stops dock, dark mode, pause animation, footer year |
+| `404.html` | Friendly page not found |
+| `favicon.svg` | Site icon |
+| `social-preview.svg` | Social sharing preview |
+| `robots.txt`, `sitemap.xml`, `.nojekyll` | Search and GitHub Pages setup |
 
 ## Projects featured
 
-Featured (pinned): `app-support-incident-platform`,
-`deployment-monitoring-platform`, `helpdesk-ticketing-api`,
-`cloudops-incident-tracker-aws`, `banking-release-platform-eks`,
-`linux-server-hardening-ansible`.
+1. `app-support-incident-platform` (original build)
+2. `deployment-monitoring-platform` (original build)
+3. `helpdesk-ticketing-api`
+4. `cloudops-incident-tracker-aws`
+5. `banking-release-platform-eks`
+6. `linux-server-hardening-ansible`
+7. `helpdesk-cloud-infrastructure` (Google Cloud and GKE, Terraform)
+8. `aws-ebs-audit-toolkit`
 
-Also listed: `helpdesk-cloud-infrastructure`, `aws-ebs-audit-toolkit`.
-
-Two projects are original builds for this portfolio. The adapted projects
-list Jas Johal (@jasjohal200) and Mahmoud Hachem (@mhachem110) as project
-contributors, with original repositories under mhachem110, credited in
-each repository and on the site.
+Two projects are original builds for this portfolio. The other six
+list Jas Johal (@jasjohal200) and Mahmoud Hachem (@mhachem110) as
+project contributors, with original repositories under mhachem110,
+credited in each repository and on the site.
 
 ## Running locally
-
-Open `index.html` in a browser, or serve the folder with any static file
-server, for example:
 
 ```bash
 python3 -m http.server 8000
@@ -44,6 +54,6 @@ Then visit `http://localhost:8000`.
 
 ## Publishing
 
-Push this repository to `jasjohal200/jasjohal200.github.io` and enable
-GitHub Pages from the default branch root. The site will be available at
-https://jasjohal200.github.io.
+This repository is `jasjohal200/jasjohal200.github.io`, served by
+GitHub Pages from the `main` branch root at
+https://jasjohal200.github.io/

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="jj">
+  <rect width="64" height="64" rx="16" fill="#22251f"/>
+  <text x="27" y="42" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="900" fill="#faf7ed" text-anchor="middle">jj</text>
+  <path d="M48 14l1.8 4.7L54.5 20.5l-4.7 1.8L48 27l-1.8-4.7-4.7-1.8 4.7-1.8z" fill="#f7e6a2"/>
+</svg>

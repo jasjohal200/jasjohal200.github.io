@@ -3,277 +3,390 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jas Johal - application support, cloud support, and junior DevOps portfolio. Incident management, monitoring, SQL reporting, APIs, CI/CD, containers, and AWS.">
-  <title>Jas Johal - Application Support &amp; Cloud Portfolio</title>
+  <title>Jasmeet Johal | Application Support, Cloud Support and Junior DevOps</title>
+  <meta name="description" content="Portfolio of Jasmeet Johal: application support, technical support, production support, cloud support, IT operations and junior DevOps projects covering incidents, logs, SQL, monitoring, APIs, Docker, Kubernetes, Terraform, AWS and Google Cloud.">
+  <link rel="canonical" href="https://jasjohal200.github.io/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f6f5ef">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jasmeet Johal">
+  <meta property="og:title" content="Jasmeet Johal | A calm corner for busy systems">
+  <meta property="og:description" content="Application support, cloud support and junior DevOps projects: incidents, logs, SQL, monitoring, APIs, containers and cloud platforms.">
+  <meta property="og:url" content="https://jasjohal200.github.io/">
+  <meta property="og:image" content="https://jasjohal200.github.io/social-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jasmeet Johal | A calm corner for busy systems">
+  <meta name="twitter:description" content="Application support, cloud support and junior DevOps projects: incidents, logs, SQL, monitoring, APIs, containers and cloud platforms.">
+  <meta name="twitter:image" content="https://jasjohal200.github.io/social-preview.svg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,900&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jasmeet Johal",
+    "url": "https://jasjohal200.github.io/",
+    "email": "mailto:jasjohal2746@gmail.com",
+    "sameAs": ["https://github.com/jasjohal200"],
+    "knowsAbout": ["Application support", "Technical support", "Production support", "Cloud support", "IT operations", "Junior DevOps", "Incident management", "SQL", "Monitoring", "Docker", "Kubernetes", "Terraform", "AWS", "Google Cloud"]
+  }
+  </script>
+  <script>
+    // Apply a saved theme before first paint to avoid a flash.
+    try {
+      var savedTheme = localStorage.getItem("jj-theme");
+      if (savedTheme === "dark" || savedTheme === "light") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+    } catch (e) { /* storage unavailable, use the default */ }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top">Jas Johal</a>
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="site-nav" id="siteNav" aria-label="Main">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-        <a class="nav-cta" href="https://github.com/jasjohal200">GitHub</a>
+      <a class="brand" href="#top" aria-label="Jasmeet Johal, back to top">
+        <span class="brand-mark" aria-hidden="true">jj<span class="spark">&#10022;</span></span>
+        <span class="brand-text">
+          <strong>Jasmeet Johal</strong>
+          <small>Support. Systems. Steady hands.</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#projects">The projects <span class="nav-count">(8)</span></a>
+        <a href="#meet-me">Meet me</a>
+        <a class="nav-cta" href="https://github.com/jasjohal200">Connect on GitHub</a>
       </nav>
+      <div class="header-controls">
+        <button type="button" class="pill-btn" id="themeToggle" aria-pressed="false" aria-label="Turn dark mode on">
+          <span aria-hidden="true" id="themeIcon">&#9790;</span> <span id="themeLabel">Dark</span>
+        </button>
+        <button type="button" class="pill-btn" id="motionToggle" aria-pressed="false" aria-label="Pause animations">
+          <span aria-hidden="true" id="motionIcon">&#10073;&#10073;</span> <span id="motionLabel">Pause</span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top">
-      <div class="wrap">
-        <p class="eyebrow">Application Support &middot; Cloud Support &middot; Junior DevOps</p>
-        <h1>Hi, I&rsquo;m Jas Johal.</h1>
-        <p class="lede">
-          I build and support applications and the platforms they run on:
-          incident management, application troubleshooting, monitoring, and
-          the automation that keeps support teams fast.
-        </p>
-        <ul class="role-list" aria-label="Target roles">
-          <li>Application Support Analyst</li>
-          <li>Technical Support Analyst</li>
-          <li>IT Support Analyst</li>
-          <li>Production Support Analyst</li>
-          <li>Junior DevOps Engineer</li>
-          <li>Cloud Support Engineer</li>
-          <li>IT Operations Analyst</li>
-        </ul>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#projects">View projects</a>
-          <a class="btn btn-ghost" href="mailto:jasjohal2746@gmail.com">Email me</a>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Welcome to my support desk</p>
+          <h1>A calm corner.<br>For busy systems.</h1>
+          <p class="lede">
+            I&rsquo;m Jasmeet Johal. I help applications, users and the
+            platforms underneath stay unblocked, with clear triage, careful
+            logs and SQL, and notes the next person can actually use.
+          </p>
+          <ul class="role-list" aria-label="Roles I am aiming for">
+            <li>Application support</li>
+            <li>Technical support</li>
+            <li>Production support</li>
+            <li>Cloud support</li>
+            <li>IT operations</li>
+            <li>Junior DevOps</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#projects">See the projects</a>
+            <a class="btn btn-light" href="mailto:jasjohal2746@gmail.com">Email me</a>
+          </div>
+          <p class="hand-note" aria-hidden="true">start with a stop below, the kettle is on &#8595;</p>
+        </div>
+
+        <div class="scene" role="img" aria-label="A small illustrated neighbourhood: a support desk house, a server house and a cloud house, with badges showing a sorted ticket, a healthy service and checked logs.">
+          <div class="orbit" aria-hidden="true"><span class="orbit-dot"></span></div>
+          <div class="sun" aria-hidden="true"></div>
+          <div class="cloud cloud-a" aria-hidden="true"></div>
+          <div class="cloud cloud-b" aria-hidden="true"></div>
+          <div class="house house-peach" aria-hidden="true">
+            <span class="roof"></span><span class="window"></span><span class="window w2"></span><span class="door"></span>
+            <span class="house-sign">support desk</span>
+          </div>
+          <div class="house house-mint" aria-hidden="true">
+            <span class="roof"></span><span class="window"></span><span class="window w2"></span><span class="door"></span>
+            <span class="house-sign">servers</span>
+          </div>
+          <div class="house house-lilac" aria-hidden="true">
+            <span class="roof"></span><span class="window"></span><span class="window w2"></span><span class="door"></span>
+            <span class="house-sign">cloud</span>
+          </div>
+          <div class="path" aria-hidden="true"></div>
+          <p class="badge badge-a" aria-hidden="true">&#10003; P1 ticket sorted</p>
+          <p class="badge badge-b" aria-hidden="true">/health &middot; 200 OK</p>
+          <p class="badge badge-c" aria-hidden="true">logs checked, cause found</p>
+          <p class="sticker" aria-hidden="true">steady hands,<br>clear notes</p>
         </div>
       </div>
-    </section>
 
-    <section class="section" id="about">
-      <div class="wrap">
-        <h2>About</h2>
-        <p>
-          My portfolio is built around the work support and operations teams
-          do every day: taking in incidents, triaging by priority and
-          impact, digging into logs and databases to find the cause, and
-          automating the repeatable parts so the next incident is faster
-          than the last.
-        </p>
-        <p>
-          The projects below cover SQL reporting, REST APIs, monitoring and
-          alerting, CI/CD pipelines, Docker and Kubernetes, Linux
-          administration, and AWS infrastructure. Two of them are original
-          builds created for this portfolio. The others list Jas Johal
-          and Mahmoud Hachem as project contributors, with original
-          repositories under
-          <a href="https://github.com/mhachem110">mhachem110</a>
-          and attribution kept in each repository.
-        </p>
+      <div class="wrap explore">
+        <div class="dock" role="group" aria-label="Featured project stops">
+          <button type="button" class="stop stop-peach is-active" data-stop="0" aria-pressed="true">
+            <span class="stop-num">01</span><span class="stop-name">Incident platform</span><span class="stop-kind">Original build</span>
+          </button>
+          <button type="button" class="stop stop-lilac" data-stop="1" aria-pressed="false">
+            <span class="stop-num">02</span><span class="stop-name">Deploy and monitor</span><span class="stop-kind">Original build</span>
+          </button>
+          <button type="button" class="stop stop-mint" data-stop="2" aria-pressed="false">
+            <span class="stop-num">03</span><span class="stop-name">Helpdesk ticketing API</span><span class="stop-kind">Contributor project</span>
+          </button>
+          <button type="button" class="stop stop-butter" data-stop="3" aria-pressed="false">
+            <span class="stop-num">04</span><span class="stop-name">CloudOps tracker</span><span class="stop-kind">Contributor project</span>
+          </button>
+        </div>
+        <article class="note-panel" aria-live="polite">
+          <p class="note-eyebrow"><span id="noteCounter">You&rsquo;re exploring 01 / 04</span> <span class="note-dot" aria-hidden="true">&middot;</span> <span id="discovered">1 of 4 stops discovered</span></p>
+          <h2 id="noteTitle">App Support Incident Platform</h2>
+          <p id="noteSummary">A small, complete version of the tools a support team uses every day. Incidents carry severities and SLAs, escalate by policy, and can be opened by a simulated service health failure. From there you search the logs, check SQL investigation queries, match a knowledge base article, resolve with a root cause, and export analytics as CSV for BI tools. Python standard library and SQLite, synthetic data only.</p>
+          <ul class="tag-list" id="noteTags">
+            <li>Incident management</li><li>SLAs and escalation</li><li>Logs</li><li>SQL</li><li>Knowledge base</li><li>CSV exports</li>
+          </ul>
+          <p class="note-link"><a id="noteRepo" href="https://github.com/jasjohal200/app-support-incident-platform">Open the repository <span aria-hidden="true">&#8599;</span></a></p>
+        </article>
       </div>
     </section>
 
-    <section class="section section-alt" id="projects">
+    <section class="section" id="projects">
       <div class="wrap">
-        <h2>Featured projects</h2>
+        <p class="eyebrow">The projects (8)</p>
+        <h2 class="section-title">Eight stops, all documented.</h2>
         <p class="section-intro">
-          Six pinned projects. Each one is documented so it can be run,
-          reviewed, and talked through in an interview.
+          Two original builds made for this portfolio, and six contributor
+          projects. Each repository explains what it does, how to run it
+          locally, and where its limits are, so it can be reviewed and
+          talked through properly.
         </p>
 
         <div class="card-grid">
-          <article class="card">
-            <p class="card-tag">Original build</p>
-            <h3><a href="https://github.com/jasjohal200/app-support-incident-platform">app-support-incident-platform</a></h3>
-            <p>
-              Application support and incident management platform: intake,
-              triage, priority and severity handling, assignment, escalation,
-              and resolution tracking, with SQL reporting views and CSV
-              exports ready for BI tools such as Power BI.
-            </p>
-            <ul class="tag-list">
-              <li>SQL</li><li>REST APIs</li><li>Support automation</li><li>Reporting</li>
-            </ul>
+          <article class="card card-peach">
+            <p class="card-top"><span class="card-num">01</span><span class="card-tag">Original build</span></p>
+            <h3>App Support Incident Platform</h3>
+            <p>Incident tracking with severities, SLAs and escalation rules, service health checks you can fail on purpose, searchable logs, a knowledge base, SQL investigation queries, and analytics with BI-ready CSV exports. Python standard library only, SQLite, synthetic data.</p>
+            <ul class="tag-list"><li>Python</li><li>SQLite</li><li>SQL</li><li>Incident management</li></ul>
+            <p class="card-link"><a href="https://github.com/jasjohal200/app-support-incident-platform">app-support-incident-platform <span aria-hidden="true">&#8599;</span></a></p>
           </article>
 
-          <article class="card">
-            <p class="card-tag">Original build</p>
-            <h3><a href="https://github.com/jasjohal200/deployment-monitoring-platform">deployment-monitoring-platform</a></h3>
-            <p>
-              Automated deployment pipeline with health checks, metrics,
-              logging, and alerting, so a bad release is caught quickly and
-              a good one is verified, not assumed.
-            </p>
-            <ul class="tag-list">
-              <li>CI/CD</li><li>Docker</li><li>Linux</li><li>Monitoring</li>
-            </ul>
+          <article class="card card-lilac">
+            <p class="card-top"><span class="card-num">02</span><span class="card-tag">Original build</span></p>
+            <h3>Deployment and Monitoring Platform</h3>
+            <p>A Python app with /health, /metrics and /version endpoints, containerised with Docker and watched by Prometheus and Grafana. GitHub Actions CI, a Terraform description of the setup, health-check and rollback scripts, and a Linux runbook for when things go wrong.</p>
+            <ul class="tag-list"><li>Docker</li><li>Prometheus</li><li>Grafana</li><li>GitHub Actions</li><li>Terraform</li></ul>
+            <p class="card-link"><a href="https://github.com/jasjohal200/deployment-monitoring-platform">deployment-monitoring-platform <span aria-hidden="true">&#8599;</span></a></p>
           </article>
 
-          <article class="card">
-            <p class="card-tag">Adapted project</p>
-            <h3><a href="https://github.com/jasjohal200/helpdesk-ticketing-api">helpdesk-ticketing-api</a></h3>
-            <p>
-              REST API for helpdesk tickets: create, assign, prioritise, and
-              track status through a clean, documented interface that other
-              tools can integrate with.
-            </p>
-            <ul class="tag-list">
-              <li>REST APIs</li><li>Application support</li><li>Ticket workflows</li>
-            </ul>
+          <article class="card card-mint">
+            <p class="card-top"><span class="card-num">03</span><span class="card-tag">Contributor project</span></p>
+            <h3>Helpdesk Ticketing API</h3>
+            <p>An ASP.NET Core (.NET 10) REST API with a small browser dashboard, backed by PostgreSQL 17. It runs as a non-root Docker container and ships with Helm charts for GKE behind an HTTPS gateway with Identity-Aware Proxy. Separate live and ready health checks, validation and rate limiting.</p>
+            <ul class="tag-list"><li>.NET 10</li><li>PostgreSQL</li><li>Docker</li><li>Helm</li><li>GKE</li></ul>
+            <p class="card-link"><a href="https://github.com/jasjohal200/helpdesk-ticketing-api">helpdesk-ticketing-api <span aria-hidden="true">&#8599;</span></a></p>
           </article>
 
-          <article class="card">
-            <p class="card-tag">Adapted project</p>
-            <h3><a href="https://github.com/jasjohal200/cloudops-incident-tracker-aws">cloudops-incident-tracker-aws</a></h3>
-            <p>
-              Incident tracking application on a three-tier AWS
-              architecture, covering cloud hosting, database-backed records,
-              and operational visibility.
-            </p>
-            <ul class="tag-list">
-              <li>AWS</li><li>SQL</li><li>Cloud operations</li>
-            </ul>
+          <article class="card card-butter">
+            <p class="card-top"><span class="card-num">04</span><span class="card-tag">Contributor project</span></p>
+            <h3>CloudOps Incident Tracker (AWS)</h3>
+            <p>Incident tracking as a three-tier system on AWS: an ASP.NET Core MVC web front end, a .NET 8 Web API with /api/incidents and /healthz, Entity Framework Core, and RDS SQL Server in isolated subnets. Terraform builds the VPC across two availability zones.</p>
+            <ul class="tag-list"><li>AWS</li><li>.NET 8</li><li>EF Core</li><li>RDS SQL Server</li><li>Terraform</li></ul>
+            <p class="card-link"><a href="https://github.com/jasjohal200/cloudops-incident-tracker-aws">cloudops-incident-tracker-aws <span aria-hidden="true">&#8599;</span></a></p>
           </article>
 
-          <article class="card">
-            <p class="card-tag">Adapted project</p>
-            <h3><a href="https://github.com/jasjohal200/banking-release-platform-eks">banking-release-platform-eks</a></h3>
-            <p>
-              Containerised release platform on Amazon EKS with Helm charts
-              and CI/CD, showing how services are packaged, deployed, and
-              observed in Kubernetes.
-            </p>
-            <ul class="tag-list">
-              <li>Kubernetes</li><li>Amazon EKS</li><li>Helm</li><li>CI/CD</li>
-            </ul>
+          <article class="card card-mint">
+            <p class="card-top"><span class="card-num">05</span><span class="card-tag">Contributor project</span></p>
+            <h3>Banking Release Platform (EKS)</h3>
+            <p>A fictional banking platform for practising release work: two .NET APIs in containers, Kubernetes deployment with Helm on Amazon EKS, Terraform-managed AWS infrastructure, CI/CD gates, monitoring and incident runbooks. All accounts and payments are made up. No real money moves.</p>
+            <ul class="tag-list"><li>Amazon EKS</li><li>Kubernetes</li><li>Helm</li><li>Terraform</li><li>CI/CD</li></ul>
+            <p class="card-link"><a href="https://github.com/jasjohal200/banking-release-platform-eks">banking-release-platform-eks <span aria-hidden="true">&#8599;</span></a></p>
           </article>
 
-          <article class="card">
-            <p class="card-tag">Adapted project</p>
-            <h3><a href="https://github.com/jasjohal200/linux-server-hardening-ansible">linux-server-hardening-ansible</a></h3>
-            <p>
-              Ansible automation for hardening Linux servers to a secure,
-              repeatable baseline: users, SSH, firewall, and system
-              settings applied consistently.
-            </p>
-            <ul class="tag-list">
-              <li>Ansible</li><li>Linux administration</li><li>Security</li>
-            </ul>
+          <article class="card card-peach">
+            <p class="card-top"><span class="card-num">06</span><span class="card-tag">Contributor project</span></p>
+            <h3>Linux Server Hardening with Ansible</h3>
+            <p>An Ansible role that applies a security baseline to Ubuntu, Debian and RHEL-family hosts: SSH key-only login, no root or password login, MaxAuthTries 3, fail2ban, and unattended upgrades on Debian-family hosts. Settings go in a validated drop-in config, and SSH restarts only when something changes.</p>
+            <ul class="tag-list"><li>Ansible</li><li>Linux</li><li>SSH</li><li>fail2ban</li></ul>
+            <p class="card-link"><a href="https://github.com/jasjohal200/linux-server-hardening-ansible">linux-server-hardening-ansible <span aria-hidden="true">&#8599;</span></a></p>
+          </article>
+
+          <article class="card card-butter">
+            <p class="card-top"><span class="card-num">07</span><span class="card-tag">Contributor project</span></p>
+            <h3>Helpdesk Cloud Infrastructure</h3>
+            <p>Terraform for the Google Cloud foundation behind the helpdesk ticketing app: VPC networking, a GKE Autopilot cluster, private Cloud SQL PostgreSQL, Artifact Registry, IAM with Workload Identity, Secret Manager metadata, and the HTTPS certificate and IAP access layers. The companion to project 03.</p>
+            <ul class="tag-list"><li>Google Cloud</li><li>Terraform</li><li>GKE Autopilot</li><li>Cloud SQL</li><li>IAM</li></ul>
+            <p class="card-link"><a href="https://github.com/jasjohal200/helpdesk-cloud-infrastructure">helpdesk-cloud-infrastructure <span aria-hidden="true">&#8599;</span></a></p>
+          </article>
+
+          <article class="card card-lilac">
+            <p class="card-top"><span class="card-num">08</span><span class="card-tag">Contributor project</span></p>
+            <h3>AWS EBS Audit Toolkit</h3>
+            <p>A read-only Python tool that finds old, unattached EBS volumes, estimates what they cost each month, and writes a grouped JSON or CSV report a cloud operations engineer can triage. It never deletes anything. The deletion plan is a review list only.</p>
+            <ul class="tag-list"><li>Python</li><li>AWS</li><li>Cost audit</li><li>JSON and CSV</li></ul>
+            <p class="card-link"><a href="https://github.com/jasjohal200/aws-ebs-audit-toolkit">aws-ebs-audit-toolkit <span aria-hidden="true">&#8599;</span></a></p>
           </article>
         </div>
+      </div>
+    </section>
 
-        <h3 class="sub-heading">More projects</h3>
-        <div class="card-grid card-grid-two">
-          <article class="card">
-            <p class="card-tag">Adapted project</p>
-            <h3><a href="https://github.com/jasjohal200/helpdesk-cloud-infrastructure">helpdesk-cloud-infrastructure</a></h3>
-            <p>
-              Infrastructure as code for hosting the helpdesk application in
-              AWS, so environments can be rebuilt consistently instead of
-              configured by hand.
-            </p>
-            <ul class="tag-list">
-              <li>AWS</li><li>Infrastructure as code</li><li>Cloud hosting</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <p class="card-tag">Adapted project</p>
-            <h3><a href="https://github.com/jasjohal200/aws-ebs-audit-toolkit">aws-ebs-audit-toolkit</a></h3>
-            <p>
-              Scripts to audit AWS EBS volumes for waste, risk, and cost:
-              unattached volumes, missing snapshots, and storage that no
-              longer earns its keep.
-            </p>
-            <ul class="tag-list">
-              <li>AWS</li><li>Automation</li><li>Cost auditing</li>
-            </ul>
-          </article>
-        </div>
+    <section class="section section-flow">
+      <div class="wrap">
+        <p class="eyebrow">How I work an incident</p>
+        <h2 class="section-title">Calm first. Curious second.</h2>
+        <ol class="flow">
+          <li class="flow-step flow-peach">
+            <span class="flow-num">1</span>
+            <h3>Intake</h3>
+            <p>Who is affected, since when, and what changed? Write it down before touching anything.</p>
+          </li>
+          <li class="flow-step flow-lilac">
+            <span class="flow-num">2</span>
+            <h3>Triage</h3>
+            <p>Severity and impact set the pace. Protect users first, then chase the root cause.</p>
+          </li>
+          <li class="flow-step flow-mint">
+            <span class="flow-num">3</span>
+            <h3>Logs and SQL</h3>
+            <p>Follow the evidence: health checks, logs, metrics and database queries, in that order.</p>
+          </li>
+          <li class="flow-step flow-butter">
+            <span class="flow-num">4</span>
+            <h3>Fix and verify</h3>
+            <p>Small, reversible fix where possible. Then prove it works, do not just assume it.</p>
+          </li>
+          <li class="flow-step flow-peach">
+            <span class="flow-num">5</span>
+            <h3>Document</h3>
+            <p>Root cause, fix and follow-ups in the ticket and runbook, so the next person starts ahead.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
     <section class="section" id="skills">
       <div class="wrap">
-        <h2>Skills</h2>
+        <p class="eyebrow">Skills</p>
+        <h2 class="section-title">What I bring to the desk.</h2>
         <div class="skill-grid">
           <div class="skill-group">
-            <h3>Application &amp; production support</h3>
+            <h3>Support and incidents</h3>
             <ul>
-              <li>Incident management, triage, and escalation</li>
-              <li>Application troubleshooting and log analysis</li>
-              <li>Ticket workflows and support automation</li>
-              <li>Runbooks and documentation</li>
+              <li>Incident intake, triage and escalation</li>
+              <li>Severity, SLA and priority handling</li>
+              <li>Ticket workflows and knowledge base notes</li>
+              <li>Runbooks and clear handover writing</li>
             </ul>
           </div>
           <div class="skill-group">
-            <h3>Data &amp; reporting</h3>
+            <h3>Troubleshooting and data</h3>
             <ul>
-              <li>SQL queries and reporting views</li>
-              <li>Database troubleshooting</li>
-              <li>CSV exports shaped for BI tools such as Power BI</li>
+              <li>Log analysis and health-check debugging</li>
+              <li>SQL investigation queries and reporting views</li>
+              <li>CSV exports shaped for BI tools</li>
+              <li>REST API checks with status codes and payloads</li>
             </ul>
           </div>
           <div class="skill-group">
-            <h3>APIs &amp; integrations</h3>
+            <h3>Cloud platforms</h3>
             <ul>
-              <li>REST API design and consumption</li>
-              <li>Request tracing and integration troubleshooting</li>
+              <li>AWS: VPC, EC2, RDS, EKS, EBS, IAM basics</li>
+              <li>Google Cloud: GKE, Cloud SQL, IAP, Workload Identity</li>
+              <li>Terraform infrastructure as code</li>
+              <li>Cost and resource auditing</li>
             </ul>
           </div>
           <div class="skill-group">
-            <h3>Cloud &amp; infrastructure</h3>
+            <h3>DevOps and automation</h3>
             <ul>
-              <li>AWS compute, storage, networking, and IAM basics</li>
-              <li>Infrastructure as code</li>
-              <li>Amazon EKS and cost / resource auditing</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h3>DevOps &amp; automation</h3>
-            <ul>
-              <li>CI/CD pipelines</li>
-              <li>Docker, Kubernetes, and Helm</li>
+              <li>Docker and Kubernetes with Helm</li>
+              <li>GitHub Actions CI/CD with quality gates</li>
               <li>Ansible and Linux server hardening</li>
-              <li>Scripting for repeatable operations</li>
+              <li>Python and shell scripting for repeatable work</li>
             </ul>
           </div>
           <div class="skill-group">
-            <h3>Monitoring &amp; observability</h3>
+            <h3>Monitoring</h3>
             <ul>
-              <li>Health checks and deployment verification</li>
-              <li>Metrics, dashboards, and alerting</li>
+              <li>Prometheus metrics and Grafana dashboards</li>
+              <li>Health, readiness and version endpoints</li>
+              <li>Deployment checks and safe rollback steps</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Applications</h3>
+            <ul>
+              <li>ASP.NET Core APIs and MVC front ends</li>
+              <li>PostgreSQL and SQL Server data layers</li>
+              <li>Validation, rate limiting and security headers</li>
             </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="contact">
+    <section class="section section-meet" id="meet-me">
+      <div class="wrap meet-grid">
+        <div>
+          <p class="eyebrow">Meet me</p>
+          <h2 class="section-title">Hello, I&rsquo;m Jasmeet.</h2>
+          <p>
+            I like the part of support where a messy problem turns into a
+            clear story: what broke, who it affected, what the evidence
+            says, and what fixed it. This portfolio is built around that
+            work, from incident queues and SQL investigations to the cloud
+            platforms underneath the applications.
+          </p>
+          <p>
+            I am aiming for application support, technical support,
+            production support, cloud support, IT operations and junior
+            DevOps roles. If a project here looks close to your team&rsquo;s
+            day to day, I would be glad to walk through it and talk about
+            how I would troubleshoot a real incident with it.
+          </p>
+        </div>
+        <aside class="attribution" aria-label="About project attribution">
+          <p class="eyebrow">A note on credit</p>
+          <p>
+            Two projects here, the incident platform and the deployment and
+            monitoring platform, are original builds by Jas Johal for this
+            portfolio.
+          </p>
+          <p>
+            The other six list project contributors: Jas Johal
+            (<a href="https://github.com/jasjohal200">@jasjohal200</a>) and
+            Mahmoud Hachem (<a href="https://github.com/mhachem110">@mhachem110</a>),
+            with the original repositories linked from each project. Credit
+            stays where it belongs, in the open.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact">
       <div class="wrap">
-        <h2>Contact</h2>
-        <p>
-          Hiring for a support, cloud support, or junior DevOps role? I
-          would be glad to walk through any of these projects and how I
-          would troubleshoot a real incident with them.
-        </p>
-        <ul class="contact-list">
-          <li>Email: <a href="mailto:jasjohal2746@gmail.com">jasjohal2746@gmail.com</a></li>
-          <li>GitHub: <a href="https://github.com/jasjohal200">github.com/jasjohal200</a></li>
-        </ul>
+        <div class="contact-card">
+          <p class="eyebrow">Say hello</p>
+          <h2 class="section-title">Got a busy system?<br>Let&rsquo;s keep it calm.</h2>
+          <p class="section-intro">
+            Email is the fastest way to reach me. GitHub has the code,
+            the runbooks and the honest limits of every project.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="mailto:jasjohal2746@gmail.com">jasjohal2746@gmail.com</a>
+            <a class="btn btn-light" href="https://github.com/jasjohal200">github.com/jasjohal200</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>&copy; <span id="year">2026</span> Jas Johal</p>
+      <p class="footer-brand"><span class="brand-mark" aria-hidden="true">jj<span class="spark">&#10022;</span></span> A calm corner. Real projects.</p>
+      <p>&copy; <span id="year">2026</span> Jasmeet Johal</p>
       <p>
-        Adapted projects list Jas Johal and Mahmoud Hachem as project
-        contributors; original repositories are under
-        <a href="https://github.com/mhachem110">mhachem110</a>.
+        Contributor projects: Jas Johal (@jasjohal200) and Mahmoud Hachem
+        (@mhachem110). Originals linked in each repository.
       </p>
     </div>
   </footer>
