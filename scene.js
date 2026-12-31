@@ -309,8 +309,8 @@ try {
     if (!w || !h) return;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
-    camera.position.z = camera.aspect < 0.85 ? 17.5 : camera.aspect < 1.15 ? 14.2 : 12.4;
-    camera.position.y = camera.aspect < 0.85 ? 7.6 : 6.4;
+    camera.position.z = camera.aspect < 0.85 ? 20.5 : camera.aspect < 1.15 ? 14.2 : 12.4;
+    camera.position.y = camera.aspect < 0.85 ? 8.8 : 6.4;
     camera.lookAt(0, 1.1, 0);
     camera.updateProjectionMatrix();
   }

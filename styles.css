@@ -884,3 +884,61 @@ body {
 .scene-selected { max-width: min(302px, calc(100% - 188px)); }
 .scene-selected-text strong { font-size: .88rem; }
 @media (max-width: 720px) { .scene-selected { max-width: none; } }
+
+/* ===== v9 mobile cleanup: no overlap, no crowding ===== */
+@media (max-width: 720px) {
+  .site-header { position: static; }
+  .header-inner { flex-wrap: wrap; padding-block: .55rem; row-gap: .5rem; column-gap: .5rem; }
+  .brand { margin-right: auto; gap: .55rem; min-width: 0; }
+  .brand-mark { width: 38px; height: 38px; border-radius: 12px; font-size: .92rem; flex: 0 0 auto; }
+  .brand-text strong { font-size: .98rem; white-space: nowrap; }
+  .brand-text small { display: none; }
+  .header-controls { margin-left: 0; gap: .4rem; flex: 0 0 auto; }
+  .pill-btn {
+    width: 44px; height: 44px; min-height: 44px; padding: 0;
+    display: grid; place-items: center; border-radius: 999px; font-size: 1rem;
+  }
+  .pill-btn #themeLabel, .pill-btn #motionLabel { display: none; }
+  .site-nav {
+    order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto;
+    gap: .45rem; padding: .1rem 0 .2rem; scrollbar-width: none;
+  }
+  .site-nav a {
+    flex: 0 0 auto; min-height: 40px; padding: .45rem .8rem;
+    font-size: .9rem; white-space: nowrap;
+  }
+  .hero { padding: 1.35rem 0 2rem; }
+  .hero-grid { gap: 1.4rem; }
+  .eyebrow { font-size: .68rem; letter-spacing: .07em; }
+  .hero h1 { font-size: clamp(2.45rem, 11.5vw, 3.2rem); margin-block: .55rem .8rem; }
+  .lede { font-size: 1rem; line-height: 1.55; }
+  .role-list { gap: .4rem; margin-block: 1rem; }
+  .role-list li { font-size: .78rem; padding: .36rem .65rem; }
+  .hero-actions { grid-template-columns: 1fr 1fr; gap: .55rem; }
+  .hero-actions .btn { min-height: 50px; font-size: .94rem; padding-inline: .6rem; }
+  .scene { min-height: 430px; border-radius: 22px; }
+  .scene .badge, .scene .sticker { display: none !important; }
+  .scene-hint { top: 12px; font-size: .66rem; padding: .42rem .75rem; }
+  .scene-selected { left: 10px; right: 10px; bottom: 62px; max-width: none; padding: .55rem; }
+  .scene-selected-num { width: 40px; height: 40px; }
+  .scene-controls { right: 10px; bottom: 10px; gap: .4rem; }
+  .scene-btn { min-height: 42px; padding: .5rem .75rem; font-size: .72rem; }
+  .stats-wrap { margin-top: 1.3rem; }
+  .stats li { min-height: 68px; padding: .7rem .4rem; }
+  .stats strong { font-size: 1.55rem; }
+  .stats span { font-size: .6rem; }
+  .explore { margin-top: 2.1rem; }
+  .explore-title { font-size: 1.85rem; }
+  .explore-hint { font-size: .94rem; }
+  .dock { gap: .55rem; }
+  .stop { min-height: 104px; padding: .85rem; }
+  .stop-name { font-size: .96rem; }
+  .note-panel { padding: 1.15rem 1rem; }
+  .section { padding: 2.3rem 0; }
+  .card { padding: 1.1rem 1rem; }
+}
+@media (max-width: 380px) {
+  .brand-text strong { font-size: .92rem; }
+  .hero-actions { grid-template-columns: 1fr; }
+  .scene { min-height: 400px; }
+}
