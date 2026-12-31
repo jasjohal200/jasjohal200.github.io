@@ -273,8 +273,8 @@ try {
 
   // Responsive sizing
   function resize() {
-    const w = mount.clientWidth || sceneEl.clientWidth;
-    const h = mount.clientHeight || sceneEl.clientHeight;
+    const w = sceneEl.clientWidth;
+    const h = sceneEl.clientHeight;
     if (!w || !h) return;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
@@ -333,6 +333,10 @@ try {
     if (firstFrame) {
       firstFrame = false;
       sceneEl.classList.add("scene-3d-ready");
+      mount.style.position = "absolute"; mount.style.inset = "0"; mount.style.opacity = "1";
+      sceneEl.querySelectorAll(".house,.hill,.tree,.lamp,.sun,.cloud,.orbit,.path,.sticker,.badge-c")
+        .forEach((el) => { el.style.display = "none"; });
+      resize();
       if (loadingEl) loadingEl.remove();
     }
   }
