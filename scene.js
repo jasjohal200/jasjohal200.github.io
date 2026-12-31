@@ -222,14 +222,45 @@ try {
   const pointer = new THREE.Vector2();
   const canvas = renderer.domElement;
 
+  const stopInfo = [
+    { num: "01", name: "Incident platform", kind: "Original build", color: "#f6c39a" },
+    { num: "02", name: "Deploy and monitor", kind: "Original build", color: "#cdbde8" },
+    { num: "03", name: "Helpdesk ticketing API", kind: "Contributor project", color: "#bfe0c0" },
+    { num: "04", name: "CloudOps tracker", kind: "Contributor project", color: "#f6df9a" }
+  ];
+  const selectedCard = document.getElementById("sceneSelected");
+  function showSelected(i, pulse) {
+    const info = stopInfo[i];
+    if (!info || !selectedCard) return;
+    document.getElementById("sceneSelectedNum").textContent = info.num;
+    document.getElementById("sceneSelectedNum").style.background = info.color;
+    document.getElementById("sceneSelectedName").textContent = info.name;
+    document.getElementById("sceneSelectedKind").textContent = info.kind;
+    selectedCard.classList.add("is-visible");
+    if (pulse) {
+      selectedCard.classList.remove("is-pulsing");
+      void selectedCard.offsetWidth;
+      selectedCard.classList.add("is-pulsing");
+    }
+  }
   function setSelected(i) {
     selected = i;
+    showSelected(i, true);
     const btn = document.querySelector('.stop[data-stop="' + i + '"]');
     if (btn) btn.click();
   }
   document.querySelectorAll(".stop[data-stop]").forEach((btn) => {
-    btn.addEventListener("click", () => { selected = parseInt(btn.getAttribute("data-stop"), 10) || 0; });
+    btn.addEventListener("click", () => {
+      selected = parseInt(btn.getAttribute("data-stop"), 10) || 0;
+      showSelected(selected, false);
+    });
   });
+  const viewBtn = document.getElementById("sceneViewBtn");
+  if (viewBtn) viewBtn.addEventListener("click", () => {
+    const panel = document.getElementById("notePanel");
+    if (panel) panel.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+  });
+  showSelected(0, false);
 
   function pick(event) {
     const rect = canvas.getBoundingClientRect();
@@ -316,6 +347,9 @@ try {
         g.userData.beacon.position.y = g.userData.h + 1.45 + Math.sin(t * 2 + g.userData.phase) * 0.09;
         g.userData.ring.position.y = g.userData.beacon.position.y;
         g.userData.ring.rotation.z = t * 0.9 + g.userData.phase;
+        const beaconScale = i === selected ? 1.35 + Math.sin(t * 4) * 0.14 : 1;
+        g.userData.beacon.scale.setScalar(beaconScale);
+        g.userData.ring.scale.setScalar(i === selected ? 1.3 + Math.sin(t * 4) * 0.12 : 1);
       }
     });
     if (!paused) {

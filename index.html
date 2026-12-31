@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,900&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
   <script type="importmap">
   { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
   </script>
@@ -104,6 +104,14 @@
           <div class="world3d" id="world3d" aria-hidden="true"></div>
           <p class="scene-loading" id="sceneLoading">Building the little neighbourhood...</p>
           <p class="scene-hint" aria-hidden="true">Drag to spin &middot; Tap a house</p>
+          <div class="scene-selected" id="sceneSelected" aria-live="polite">
+            <span class="scene-selected-num" id="sceneSelectedNum">01</span>
+            <span class="scene-selected-text">
+              <strong id="sceneSelectedName">Incident platform</strong>
+              <small id="sceneSelectedKind">Original build</small>
+            </span>
+            <button type="button" class="scene-view-btn" id="sceneViewBtn">View &#8595;</button>
+          </div>
           <div class="scene-controls">
             <button type="button" class="scene-btn" id="sceneRotate" aria-label="Rotate the 3D neighbourhood">&#8635; Rotate</button>
             <button type="button" class="scene-btn" id="sceneReset" aria-label="Reset the 3D view">&#8634; Reset</button>
@@ -431,7 +439,7 @@
     </div>
   </footer>
 
-  <script src="script.js?v=6"></script>
-  <script type="module" src="scene.js?v=6"></script>
+  <script src="script.js?v=7"></script>
+  <script type="module" src="scene.js?v=7"></script>
 </body>
 </html>

@@ -843,3 +843,41 @@ body {
 #noteSummary { align-self: start; margin-top: .55rem; }
 .note-link { align-self: start; }
 @media (max-width: 720px) { .stats span { white-space: normal; } }
+
+/* Scene selected project card: instant feedback on house tap */
+.scene-hint { bottom: auto; top: 14px; }
+.scene-selected {
+  position: absolute; left: 14px; bottom: 14px; z-index: 7;
+  display: flex; align-items: center; gap: .7rem;
+  max-width: min(340px, calc(100% - 150px));
+  background: rgba(255,253,246,.96); color: #22251f;
+  border: 1.5px solid var(--ink); border-radius: 16px;
+  padding: .6rem .65rem .6rem .6rem;
+  box-shadow: 0 14px 30px rgba(34,37,31,.22);
+  opacity: 0; transform: translateY(8px); pointer-events: none;
+  transition: opacity .25s ease, transform .25s ease;
+}
+.scene-selected.is-visible { opacity: 1; transform: none; pointer-events: auto; }
+.scene-selected.is-pulsing { animation: scenePulse .45s ease; }
+@keyframes scenePulse { 0% { transform: scale(1); } 40% { transform: scale(1.045); } 100% { transform: scale(1); } }
+.scene-selected-num {
+  flex: 0 0 auto; width: 42px; height: 42px; border-radius: 12px;
+  display: grid; place-items: center; font-family: var(--mono);
+  font-weight: 800; font-size: .92rem; border: 1.5px solid rgba(34,37,31,.35);
+}
+.scene-selected-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
+.scene-selected-text strong { font-size: .95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.scene-selected-text small { font-family: var(--mono); font-size: .64rem; text-transform: uppercase; letter-spacing: .06em; opacity: .72; }
+.scene-view-btn {
+  flex: 0 0 auto; font-family: var(--mono); font-size: .74rem; font-weight: 800;
+  background: #22251f; color: #fffdf6; border: 0; border-radius: 999px;
+  padding: .55rem .8rem; min-height: 40px; cursor: pointer;
+}
+.scene-view-btn:hover { background: #3a3f34; }
+.scene-controls { bottom: 14px; }
+.scene-fallback .scene-selected { display: none; }
+@media (max-width: 720px) {
+  .scene-selected { left: 10px; right: 10px; bottom: 58px; max-width: none; }
+  .scene-controls { right: 10px; bottom: 10px; }
+  .scene-hint { top: 10px; }
+}
