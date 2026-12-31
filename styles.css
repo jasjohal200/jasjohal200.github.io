@@ -262,7 +262,7 @@ html[data-theme="dark"] .brand-mark .spark { color: #7a5b00; }
 @keyframes bob { from { transform: translateY(-4px) rotate(-1deg); } to { transform: translateY(5px) rotate(1deg); } }
 
 .sticker {
-  position: absolute; left: 6%; bottom: 74px; margin: 0;
+  position: absolute; left: 5%; bottom: 14px; margin: 0;
   background: var(--ink); color: var(--bg);
   font-family: var(--mono); font-size: 0.78rem; font-weight: 600; line-height: 1.35;
   padding: 0.6rem 0.9rem; border-radius: 14px;
@@ -275,10 +275,11 @@ html[data-theme="dark"] .brand-mark .spark { color: #7a5b00; }
   display: grid; grid-template-columns: 1.15fr 0.85fr;
   gap: 1.25rem; margin-top: 2.75rem; align-items: stretch;
 }
-.dock { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.85rem; }
+.dock { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.85rem; align-content: start; }
 .stop {
   font-family: var(--font); text-align: left; cursor: pointer;
   color: #22251f; border: 2px solid transparent; border-radius: var(--radius);
+  min-height: 148px;
   padding: 1rem 1rem 0.9rem; display: flex; flex-direction: column; gap: 0.3rem;
   transition: transform 0.18s ease, border-color 0.18s ease;
 }
@@ -290,7 +291,7 @@ html[data-theme="dark"] .brand-mark .spark { color: #7a5b00; }
 .stop-butter { background: var(--butter); }
 .stop-num { font-family: var(--mono); font-size: 0.78rem; font-weight: 600; }
 .stop-name { font-weight: 900; font-size: 1.02rem; line-height: 1.2; }
-.stop-kind { font-family: var(--mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.stop-kind { font-family: var(--mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; margin-top: auto; }
 
 .note-panel {
   background: var(--card); border: 1.5px solid var(--line);
@@ -457,7 +458,7 @@ html[data-motion="paused"] { scroll-behavior: auto; }
   .roof { border-left-width: 54px; border-right-width: 54px; }
   .badge-c { display: none; }
   .badge-a { top: 138px; }
-  .sticker { bottom: 66px; }
+  .sticker { bottom: 12px; }
   .flow { grid-template-columns: 1fr; }
   .skill-grid { grid-template-columns: 1fr; }
   .dock { grid-template-columns: 1fr 1fr; }
