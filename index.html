@@ -10,19 +10,19 @@
   <meta name="theme-color" content="#f6f5ef">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jasmeet Johal">
-  <meta property="og:title" content="Jasmeet Johal | A calm corner for busy systems">
+  <meta property="og:title" content="Jasmeet Johal | Calm support for busy systems">
   <meta property="og:description" content="Application support, cloud support and junior DevOps projects: incidents, logs, SQL, monitoring, APIs, containers and cloud platforms.">
   <meta property="og:url" content="https://jasjohal200.github.io/">
   <meta property="og:image" content="https://jasjohal200.github.io/social-preview.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Jasmeet Johal | A calm corner for busy systems">
+  <meta name="twitter:title" content="Jasmeet Johal | Calm support for busy systems">
   <meta name="twitter:description" content="Application support, cloud support and junior DevOps projects: incidents, logs, SQL, monitoring, APIs, containers and cloud platforms.">
   <meta name="twitter:image" content="https://jasjohal200.github.io/social-preview.svg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,900&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
   <script type="importmap">
   { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
   </script>
@@ -79,12 +79,12 @@
     <section class="hero" id="top">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Welcome to my support desk</p>
-          <h1>A calm corner.<br><span class="hero-accent">For busy systems.</span></h1>
+          <p class="eyebrow">Jasmeet Johal &middot; Application and cloud support</p>
+          <h1>Calm support<br>for <span class="hero-accent">busy systems.</span></h1>
           <p class="lede">
-            I&rsquo;m Jasmeet Johal. I help applications, users and the
-            platforms underneath stay unblocked, with clear triage, careful
-            logs and SQL, and notes the next person can actually use.
+            I triage incidents, read logs and SQL, and help applications
+            and cloud platforms stay running, with clear notes the next
+            person can actually use.
           </p>
           <ul class="role-list" aria-label="Roles I am aiming for">
             <li>Application support</li>
@@ -98,13 +98,6 @@
             <a class="btn btn-dark" href="#projects">See the projects</a>
             <a class="btn btn-light" href="mailto:jasjohal2746@gmail.com">Email me</a>
           </div>
-          <p class="hand-note" aria-hidden="true">start with a stop below, the kettle is on &#8595;</p>
-          <ul class="stats" aria-label="Portfolio at a glance">
-            <li><strong data-count="8">8</strong><span>projects</span></li>
-            <li><strong data-count="2">2</strong><span>original builds</span></li>
-            <li><strong data-count="4">4</strong><span>featured stops</span></li>
-            <li><strong data-count="6">6</strong><span>contributor projects</span></li>
-          </ul>
         </div>
 
         <div class="scene" id="scene" role="img" aria-label="An interactive 3D neighbourhood with four project houses. Drag to spin it, or tap a house to explore that project. The featured stop buttons below do the same job.">
@@ -146,7 +139,23 @@
         </div>
       </div>
 
+      <div class="wrap stats-wrap">
+          <ul class="stats" aria-label="Portfolio at a glance">
+            <li><strong data-count="8">8</strong><span>projects</span></li>
+            <li><strong data-count="2">2</strong><span>original builds</span></li>
+            <li><strong data-count="4">4</strong><span>featured projects</span></li>
+            <li><strong data-count="6">6</strong><span>contributor projects</span></li>
+          </ul>
+      </div>
+
       <div class="wrap explore">
+        <div class="explore-head">
+          <div>
+            <p class="eyebrow">Featured projects</p>
+            <h2 class="explore-title">Start with these four.</h2>
+          </div>
+          <p class="explore-hint">Pick a card, or tap a house in the 3D neighbourhood above.</p>
+        </div>
         <div class="dock" role="group" aria-label="Featured project stops">
           <button type="button" class="stop stop-peach is-active" data-stop="0" aria-pressed="true">
             <span class="stop-num">01</span><span class="stop-name">Incident platform</span><span class="stop-kind">Original build</span>
@@ -163,7 +172,7 @@
         </div>
         <article class="note-panel" id="notePanel" aria-live="polite">
           <div class="note-progress" aria-hidden="true"><span id="noteProgress"></span></div>
-          <p class="note-eyebrow"><span id="noteCounter">You&rsquo;re exploring 01 / 04</span> <span class="note-dot" aria-hidden="true">&middot;</span> <span id="discovered">1 of 4 stops discovered</span></p>
+          <p class="note-eyebrow"><span id="noteCounter">Featured project 01 / 04</span> <span class="note-dot" aria-hidden="true">&middot;</span> <span id="discovered">1 of 4 viewed</span></p>
           <h2 id="noteTitle">App Support Incident Platform</h2>
           <p id="noteSummary">A small, complete version of the tools a support team uses every day. Incidents carry severities and SLAs, escalate by policy, and can be opened by a simulated service health failure. From there you search the logs, check SQL investigation queries, match a knowledge base article, resolve with a root cause, and export analytics as CSV for BI tools. Python standard library and SQLite, synthetic data only.</p>
           <ul class="tag-list" id="noteTags">
@@ -173,18 +182,12 @@
         </article>
       </div>
 
-      <div class="ticker" aria-label="Tools and topics in this portfolio">
-        <div class="ticker-track">
-          <span>Incidents</span><span aria-hidden="true">&#10022;</span><span>Logs</span><span aria-hidden="true">&#10022;</span><span>SQL</span><span aria-hidden="true">&#10022;</span><span>Monitoring</span><span aria-hidden="true">&#10022;</span><span>APIs</span><span aria-hidden="true">&#10022;</span><span>Docker</span><span aria-hidden="true">&#10022;</span><span>Kubernetes</span><span aria-hidden="true">&#10022;</span><span>Terraform</span><span aria-hidden="true">&#10022;</span><span>AWS</span><span aria-hidden="true">&#10022;</span><span>Google Cloud</span><span aria-hidden="true">&#10022;</span><span>Linux</span><span aria-hidden="true">&#10022;</span>
-          <span aria-hidden="true">Incidents &#10022; Logs &#10022; SQL &#10022; Monitoring &#10022; APIs &#10022; Docker &#10022; Kubernetes &#10022; Terraform &#10022; AWS &#10022; Google Cloud &#10022; Linux &#10022;</span>
-        </div>
-      </div>
     </section>
 
     <section class="section" id="projects">
       <div class="wrap">
         <p class="eyebrow">The projects (8)</p>
-        <h2 class="section-title">Eight stops, all documented.</h2>
+        <h2 class="section-title">Eight projects, all documented.</h2>
         <p class="section-intro">
           Two original builds made for this portfolio, and six contributor
           projects. Each repository explains what it does, how to run it
@@ -419,7 +422,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p class="footer-brand"><span class="brand-mark" aria-hidden="true">jj<span class="spark">&#10022;</span></span> A calm corner. Real projects.</p>
+      <p class="footer-brand"><span class="brand-mark" aria-hidden="true">jj<span class="spark">&#10022;</span></span> Calm support. Real projects.</p>
       <p>&copy; <span id="year">2026</span> Jasmeet Johal</p>
       <p>
         Contributor projects: Jas Johal (@jasjohal200) and Mahmoud Hachem
@@ -428,7 +431,7 @@
     </div>
   </footer>
 
-  <script src="script.js?v=4"></script>
-  <script type="module" src="scene.js?v=4"></script>
+  <script src="script.js?v=5"></script>
+  <script type="module" src="scene.js?v=5"></script>
 </body>
 </html>

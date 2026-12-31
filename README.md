@@ -10,7 +10,7 @@ Live site: https://jasjohal200.github.io/
 
 ## Design
 
-A calm corner for busy systems. Cream paper background, ink text, and
+Calm support for busy systems. Cream paper background, ink text, and
 peach, lilac, mint, and butter project colours, with DM Sans for text
 and IBM Plex Mono for labels. The hero has a CSS illustrated support
 desk neighbourhood built with Three.js: drag to spin it, tap a house

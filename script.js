@@ -134,10 +134,10 @@
       btn.setAttribute("aria-pressed", String(active));
     });
 
-    if (noteCounter) noteCounter.textContent = "You\u2019re exploring " + pad(index + 1) + " / " + pad(stops.length);
+    if (noteCounter) noteCounter.textContent = "Featured project " + pad(index + 1) + " / " + pad(stops.length);
     if (discoveredEl) {
       var count = Object.keys(discovered).length;
-      discoveredEl.textContent = count + " of " + stops.length + " stops discovered";
+      discoveredEl.textContent = count + " of " + stops.length + " viewed";
     }
     if (noteTitle) noteTitle.textContent = stop.title;
     if (noteSummary) noteSummary.textContent = stop.summary;
