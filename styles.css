@@ -881,3 +881,6 @@ body {
   .scene-controls { right: 10px; bottom: 10px; }
   .scene-hint { top: 10px; }
 }
+.scene-selected { max-width: min(302px, calc(100% - 188px)); }
+.scene-selected-text strong { font-size: .88rem; }
+@media (max-width: 720px) { .scene-selected { max-width: none; } }
