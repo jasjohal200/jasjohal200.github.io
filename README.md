@@ -13,16 +13,19 @@ Live site: https://jasjohal200.github.io/
 A calm corner for busy systems. Cream paper background, ink text, and
 peach, lilac, mint, and butter project colours, with DM Sans for text
 and IBM Plex Mono for labels. The hero has a CSS illustrated support
-desk neighbourhood, four featured project stops that update an
-exploring panel, dark mode, and a pause animation control. No build
-step, no framework, and no external images. The page still reads well
-with JavaScript off.
+desk neighbourhood built with Three.js: drag to spin it, tap a house
+to explore that project, with rotate and reset controls, dark mode
+lighting, and a CSS illustration fallback if WebGL is unavailable.
+Four featured project stops update an exploring panel, and a pause
+animation control stops the motion. No build step and no external
+images. The page still reads well with JavaScript off.
 
 | File | Purpose |
 | --- | --- |
 | `index.html` | Hero, featured stops, all 8 projects, incident flow, skills, about, contact |
 | `styles.css` | Responsive light and dark styling, reduced motion support |
 | `script.js` | Featured stops dock, dark mode, pause animation, footer year |
+| `scene.js` | Three.js interactive neighbourhood, drag and tap houses |
 | `404.html` | Friendly page not found |
 | `favicon.svg` | Site icon |
 | `social-preview.svg` | Social sharing preview |
